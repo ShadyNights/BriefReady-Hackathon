@@ -1,11 +1,29 @@
 # BriefReady — Team Code Armour
 
-**Evidence-Based Project Brief Generation and Requirement Clarification Platform**
+### Evidence-Based Project Brief Generation & Scope Assurance Platform
 
-**Source package version:** 1.6.0  
+**Turn informal client requests into structured, evidence-backed project requirements.**
+
+BriefReady helps engineering teams understand what clients actually requested before committing to development. It combines AI-assisted requirement extraction with deterministic evidence validation, contradiction detection, engineering readiness analysis, sensitive-input protection, and scope-change verification.
+
+**Core capabilities**
+- Evidence Ledger — trace requirements to exact client statements.
+- ScopeGuard — identify contradictions and unresolved scope decisions.
+- Secure Intake Shield — detect sensitive information before AI processing.
+- Build Readiness Radar — assess engineering readiness across ten dimensions.
+- Client Decision Ledger — track client responses and human review.
+- Scope Drift Sentinel — compare original requirements with subsequent changes.
+- Acceptance Verification Matrix — create source-backed verification plans.
+
+**Live Demo:** https://briefready-hackathon.netlify.app/
+
+**Repository:** https://github.com/ShadyNights/BriefReady-Hackathon
+
 **Team:** Code Armour
 
-BriefReady turns one pasted client request into an evidence-backed requirement review, an editable project brief, a deliverables checklist, and prioritised questions to ask the client.
+*Evidence first. Clarity before commitment.*
+
+---
 
 > **Core principle:** Never present an assumption as a client-confirmed requirement. Make uncertainty visible before work begins.
 
