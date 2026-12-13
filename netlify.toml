@@ -1,0 +1,7 @@
+[build]
+  command = "npm run build"
+
+[build.environment]
+  # These are non-secret runtime configuration values whose defaults also appear in source and docs.
+  # Keep GROQ_API_KEY actively scanned by Netlify Secrets Scanning.
+  SECRETS_SCAN_OMIT_KEYS = "GROQ_MODEL,BRIEFREADY_CLIENT_IP_HEADER,BRIEFREADY_PROVIDER_TIMEOUT_MS,BRIEFREADY_RATE_LIMIT_PER_MINUTE"
